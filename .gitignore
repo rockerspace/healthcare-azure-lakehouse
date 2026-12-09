@@ -9,3 +9,6 @@ data/lakehouse/
 spark-warehouse/
 metastore_db/
 derby.log
+mlflow.db
+mlruns/
+mlartifacts/
