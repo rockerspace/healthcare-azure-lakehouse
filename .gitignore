@@ -5,3 +5,7 @@ __pycache__/
 *.pyc
 data/raw/
 .databricks/
+data/lakehouse/
+spark-warehouse/
+metastore_db/
+derby.log
